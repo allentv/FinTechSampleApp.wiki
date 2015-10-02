@@ -1,0 +1,1 @@
+Copyright (c) 2015 Allen Thomas Varghese. All rights to app source code reserved by author (except for ionic or 3rd party libraries).
